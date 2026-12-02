@@ -1,2 +1,5 @@
 # wave-vault
-Lightweight Godot utilities and helpers (wave-vault)
+
+Lightweight `Godot` utilities maintained by @aetherdrifthq.
+
+- Focus: Building practical automation for small engineering teams.
